@@ -13,6 +13,8 @@ Tavsiyeleriniz ile geliştirmeye aldığımız güncellemeleri buradan takip ede
 Güncelleme yüklendiğinde ayrıca versiyon numarası ile sayfalaştırılmaktadır.
 {% endhint %}
 
+[Muhasip artık Claude dizininde](claude.md) · 20 Aralık 2026
+
 
 
 

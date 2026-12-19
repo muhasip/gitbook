@@ -11,6 +11,8 @@ coverY: 0
 
 Bu başlıkta 1 Ocak sonrasında yapılan ve yayınlamaya uygun güncellemeleri takip edebilirsiniz.
 
+**20 Aralık 2026** · Haftalık beklenen tahsilatlarınızı Claude’a sorabilirsiniz. [Muhasip’i Claude’a bağlayın](guncellemeler/muhasip/claude.md).
+
 
 
 {% content-ref url="guncellemeler/muhasip/" %}
